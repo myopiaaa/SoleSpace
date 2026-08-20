@@ -1,0 +1,307 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    background: #f7f5f2;
+    color: #222;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.container {
+    width: min(1100px, 90%);
+    margin: 0 auto;
+    padding: 0 20px; 
+}
+
+
+.site-header {
+    position: static;
+    width: 100%;
+    background: white;
+    border-bottom: 1px solid #e8e3dd;
+}
+
+.nav {
+    min-height: 72px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    width: 100%;
+}
+
+.logo {
+    font-size: 1.35rem;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+}
+
+.logo span {
+    color: #ce422b;
+}
+
+nav {
+    display: flex;
+    gap: 24px;
+    font-size: 0.95rem;
+    color: #555;
+}
+
+nav a:hover {
+    color: #ce422b;
+}
+
+.intro {
+    padding: 50px 0;
+    background: linear-gradient(135deg, #f0eae1, #f9f6f0);
+}
+
+.intro-content {
+    max-width: 100%;
+}
+
+.eyebrow {
+    color: #ce422b;
+    font-size: 0.78rem;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+h1 {
+    font-size: clamp(2.5rem, 6vw, 4.5rem);
+    line-height: 1.05;
+    letter-spacing: -2px;
+    max-width: 850px;
+}
+
+.intro-text {
+    max-width: 650px;
+    margin: 10px 0 10px;
+    color: #625e59;
+    font-size: 1.08rem;
+}
+
+.btn {
+    display: inline-block;
+    background: #111;
+    color: white;
+    padding: 13px 22px;
+    border-radius: 8px;
+    font-weight: 700;
+    transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.btn:hover {
+    background: #ce422b;
+    transform: translateY(-2px);
+}
+
+.posts-section {
+    padding: 30px 0 10px;
+    background: #ffffff;
+}
+
+.section-heading {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    gap: 30px;
+    margin-bottom: 38px;
+}
+
+h2 {
+    font-size: clamp(2rem, 4vw, 3rem);
+    line-height: 1.1;
+    letter-spacing: -1px;
+}
+
+.section-description {
+    max-width: 420px;
+    color: #716d67;
+}
+
+.posts-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 250px);
+    gap: 24px;
+    justify-content: center;
+}
+
+.post-card {
+    background: #fff;
+    border: 1px solid #e8e3dd;
+    border-radius: 14px;
+    overflow: hidden;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.post-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+}
+
+.post-image {
+    height: 190px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.post-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+    transform: scale(2.2);
+}
+
+.classic {
+    background: #2b3a4a;
+}
+
+.retro img{
+    transform: scale(1.7);
+}
+
+.min img{
+    transform: scale(1.8);
+}
+
+.care {
+    background: #4a5d4e;
+    
+}
+
+.care img {
+    transform: scale(2.5);
+}
+
+.post-content {
+    padding: 24px;
+}
+
+.post-date {
+    color: #9a938a;
+    font-size: 0.8rem;
+    margin-bottom: 8px;
+}
+
+.mina{
+    margin-top:-3px;
+    margin-bottom: -3px;
+}
+
+.post-content h3 {
+    font-size: 1.3rem;
+    line-height: 1.25;
+    margin-bottom: 12px;
+}
+
+.post-content p {
+    color: #6e6962;
+    margin-bottom: 18px;
+}
+
+.view-blog {
+    color: #2C3E50;
+    font-weight: 800;
+}
+
+.view-blog:hover {
+    text-decoration: underline;
+}
+
+.about-section {
+    padding: 20px 0;
+}
+
+.about-box {
+    background: #181818;
+    color: #fff;
+    border-radius: 18px;
+    padding: 58px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+}
+
+.about-box .eyebrow {
+    color: #ef806e;
+}
+
+.about-box p:last-child {
+    color: #d2d0cc;
+    font-size: 1.05rem;
+}
+
+
+footer {
+    background: #111;
+    color: #bdb9b3;
+}
+
+.footer-content {
+    min-height: 72px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0px;
+    font-size: 0.85rem;
+}
+
+.blog-section {
+    padding: 30px 0;
+}
+
+.content-section {
+    padding: 10px 0;
+}   
+
+.content-sectionb p{
+    margin-bottom: 20px;    
+}   
+
+.intro-contentb {
+    margin-top: 100px;
+    margin-bottom: 30px;
+}
+
+
+.layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    margin-top: 30px;
+}
+
+.layout img {
+    width: 100%;
+    object-fit: cover;
+    border-radius: 14px;
+}
+
+.puma,
+.conv {
+    height: 250px;
+    object-fit: cover;
+}
+
+.oni {
+    height: 509px;
+    object-fit: cover;
+}
